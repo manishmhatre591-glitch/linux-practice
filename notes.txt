@@ -1,0 +1,14 @@
+>= mitake nayi line banayegi >>= neeche nayi line jogedi
+chmod u+x file = chalane ki permition
+script: poocho , read , dikhao
+echo = apna text screen par dikhati he
+notes.txt mein neechevjob deta hai 
+>> file pehelese na hoto banati he
+cat.notes.txt = file ke andar ka sab kuch dikhatahe
+grep = file me shabd dhundo 
+if me[] ke andar dono tarf sapce, end me fi
+-eq barabar , -gt bada , -lt chota, -le chota ya barabar
+range {1..10} me 2 dot
+
+read ke bad variable ka nam ,jaise : read num
+echo ke bad space zaroori
